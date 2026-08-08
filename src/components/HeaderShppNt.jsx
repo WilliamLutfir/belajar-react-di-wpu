@@ -1,0 +1,1 @@
+export default function Header(){ return <p className="font-bold text-4xl p-4 text-center text-white bg-[#283618] rounded-t-xl">Catatan Belanjaku 📝</p> }
